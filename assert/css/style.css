@@ -1,0 +1,567 @@
+
+/* ---------- Colors ---------- */
+:root {
+  --cyan: #4cc9f0;
+  --pink: #f04ce8;
+  --text: #e6f7fd;   
+}
+
+
+
+
+/* =====================================================
+   DASHBOARD  (#home, #parts)
+   ===================================================== */
+
+
+#home,
+#parts {
+  color: var(--text);
+}
+
+#home p {
+  line-height: 1.7;
+}
+
+#home .lead {
+  color: #fff;
+  font-size: 1.15rem;
+}
+
+
+#home h1,
+#parts h2 {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--cyan);
+  letter-spacing: 1px;
+  text-shadow: 0 0 6px color-mix(in srgb, var(--cyan) 50%, transparent);
+}
+
+/* ---------- Cards ---------- */
+.part-card {
+  color: var(--text);
+  border: 1px solid color-mix(in srgb, var(--cyan) 40%, transparent);
+  transition: all 0.3s ease;
+}
+
+.part-card .card-title {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--cyan);
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.part-card .card-text {
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.part-card:hover {
+  border-color: var(--pink);
+  box-shadow: 0 0 20px color-mix(in srgb, var(--pink) 50%, transparent);
+  transform: translateY(-5px);
+}
+
+.part-card:hover .card-title {
+  color: var(--pink);
+}
+
+/* =====================================================
+   NAVBAR
+   ===================================================== */
+.navbar {
+  --bs-navbar-color: #fff;
+  --bs-navbar-hover-color: var(--cyan);
+  --bs-navbar-active-color: var(--cyan);
+  --bs-navbar-brand-color: var(--cyan);
+  --bs-navbar-brand-hover-color: var(--pink);
+
+  font-family: 'Orbitron', sans-serif;
+  background: #000;
+  border-bottom: 1px solid color-mix(in srgb, var(--cyan) 35%, transparent);
+  box-shadow: 0 4px 25px color-mix(in srgb, var(--cyan) 20%, transparent);
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+/* Links: hover underline animation */
+.navbar .nav-link {
+  position: relative;
+  letter-spacing: 2px;
+}
+
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: var(--cyan);
+  transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+  width: 100%;
+}
+
+/* Pink button (Login / Logout / Signup) */
+.btn-logout {
+  --bs-btn-color: var(--pink);
+  --bs-btn-border-color: var(--pink);
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: var(--pink);
+  --bs-btn-hover-border-color: var(--pink);
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: var(--pink);
+  --bs-btn-active-border-color: var(--pink);
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 2px;
+}
+
+.btn-logout:hover {
+  box-shadow: 0 0 15px var(--pink);
+}
+
+/* =====================================================
+   LOGIN / SIGNUP
+   ===================================================== */
+.auth-card {
+  /* Bootstrap ke apne rang ke variables ko cyan karna */
+  --bs-border-color: var(--cyan);
+  --bs-body-color: var(--cyan);
+
+  border: 1px solid color-mix(in srgb, var(--cyan) 40%, transparent);
+  box-shadow: 0 0 30px color-mix(in srgb, var(--cyan) 25%, transparent);
+}
+
+.auth-title,
+.auth-card .form-label {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--cyan) !important;
+}
+
+.auth-card .form-label {
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+/* Fields: text aur border blue */
+.auth-card .form-control,
+.auth-card .form-select {
+  background-color: #000 !important;
+  color: var(--cyan) !important;
+  caret-color: var(--cyan);
+  border: 1px solid var(--cyan) !important;
+}
+
+.auth-card .form-control::placeholder {
+  color: color-mix(in srgb, var(--cyan) 45%, transparent);
+}
+
+/* Field par click (focus): blue highlight */
+.auth-card .form-control:focus,
+.auth-card .form-select:focus {
+  border-color: var(--cyan) !important;
+  box-shadow: 0 0 0 0.2rem color-mix(in srgb, var(--cyan) 35%, transparent) !important;
+}
+
+/* Text select karne par blue highlight */
+.auth-card ::selection {
+  background: var(--cyan);
+  color: #000;
+}
+
+/* Role dropdown ki list */
+.auth-card .form-select option {
+  background: #000;
+  color: var(--cyan);
+}
+
+/* Browser autofill ka safed/peela background hatana */
+.auth-card .form-control:-webkit-autofill {
+  -webkit-text-fill-color: var(--cyan);
+  -webkit-box-shadow: 0 0 1000px 1000px #000 inset;
+  caret-color: var(--cyan);
+}
+
+.auth-card a {
+  color: var(--pink);
+}
+
+/* =====================================================
+   MANAGE QUESTIONS  (manage_question.php)
+   Sirf <body class="manage-page"> ke andar kaam karta hai
+   ===================================================== */
+
+/* ---------- Headings ---------- */
+.manage-page .manage-title {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--cyan);
+  text-shadow: 0 0 6px color-mix(in srgb, var(--cyan) 50%, transparent);
+}
+
+.manage-page h4 {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--cyan);
+}
+
+/* ---------- Add / Delete tabs ---------- */
+.manage-page .nav-pills {
+  --bs-nav-pills-link-active-color: #000;
+  --bs-nav-pills-link-active-bg: var(--cyan);
+}
+
+.manage-page .nav-pills .nav-link {
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 2px;
+  color: var(--cyan);
+  border: 1px solid color-mix(in srgb, var(--cyan) 40%, transparent);
+  border-radius: 0;
+  transition: all 0.3s ease;
+}
+
+.manage-page .nav-pills .nav-link:hover {
+  border-color: var(--pink);
+  color: var(--pink);
+}
+
+.manage-page .nav-pills .nav-link.active {
+  background: var(--cyan);
+  color: #000;
+  border-color: var(--cyan);
+  box-shadow: 0 0 15px color-mix(in srgb, var(--cyan) 50%, transparent);
+}
+
+/* ---------- Labels ---------- */
+.manage-page .form-label {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  color: var(--cyan);
+}
+
+/* ---------- Fields ---------- */
+.manage-page .form-control,
+.manage-page .form-select {
+  background-color: #000 !important;
+  color: var(--cyan) !important;
+  caret-color: var(--cyan);
+  border: 1px solid var(--cyan) !important;
+}
+
+.manage-page .form-control::placeholder {
+  color: color-mix(in srgb, var(--cyan) 45%, transparent);
+}
+
+.manage-page .form-control:focus,
+.manage-page .form-select:focus {
+  border-color: var(--cyan) !important;
+  box-shadow: 0 0 0 0.2rem color-mix(in srgb, var(--cyan) 35%, transparent) !important;
+}
+
+.manage-page .form-select option {
+  background: #000;
+  color: var(--cyan);
+}
+
+.manage-page ::selection {
+  background: var(--cyan);
+  color: #000;
+}
+
+/* ---------- Submit button (cyan) ---------- */
+.manage-page .btn-primary {
+  --bs-btn-color: var(--cyan);
+  --bs-btn-bg: transparent;
+  --bs-btn-border-color: var(--cyan);
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: var(--cyan);
+  --bs-btn-hover-border-color: var(--cyan);
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: var(--cyan);
+  --bs-btn-active-border-color: var(--cyan);
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 2px;
+}
+
+.manage-page .btn-primary:hover {
+  box-shadow: 0 0 15px var(--cyan);
+}
+
+/* ---------- Delete button (pink) ---------- */
+.manage-page .btn-danger {
+  --bs-btn-color: var(--pink);
+  --bs-btn-bg: transparent;
+  --bs-btn-border-color: var(--pink);
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: var(--pink);
+  --bs-btn-hover-border-color: var(--pink);
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: var(--pink);
+  --bs-btn-active-border-color: var(--pink);
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 2px;
+}
+
+.manage-page .btn-danger:hover {
+  box-shadow: 0 0 15px var(--pink);
+}
+
+/* ---------- Table ---------- */
+.manage-page .table {
+  --bs-table-bg: #000;
+  --bs-table-color: var(--cyan);
+  --bs-table-striped-bg: color-mix(in srgb, var(--cyan) 8%, #000);
+  --bs-table-striped-color: var(--cyan);
+  --bs-table-border-color: color-mix(in srgb, var(--cyan) 35%, transparent);
+  border: 1px solid color-mix(in srgb, var(--cyan) 40%, transparent);
+}
+
+.manage-page .table thead th {
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 1px;
+  color: var(--pink);
+}
+
+/* ---------- Popup message ---------- */
+.manage-page .modal-content {
+  background: #000 !important;
+  border: 1px solid color-mix(in srgb, var(--cyan) 40%, transparent);
+  box-shadow: 0 0 30px color-mix(in srgb, var(--cyan) 25%, transparent);
+}
+
+.manage-page .modal-header {
+  border-bottom: 1px solid color-mix(in srgb, var(--cyan) 35%, transparent);
+}
+
+.manage-page .modal-title {
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 1px;
+}
+
+/* Success = cyan, Error / Warning = pink */
+.manage-page .msg-success .modal-title { color: var(--cyan); }
+.manage-page .msg-danger .modal-title,
+.manage-page .msg-warning .modal-title { color: var(--pink); }
+
+.manage-page .modal-body {
+  color: var(--cyan);
+}
+
+.manage-page .modal-footer {
+  border-top: 1px solid color-mix(in srgb, var(--cyan) 35%, transparent);
+}
+
+.manage-page .modal-footer .btn-light {
+  background: transparent;
+  color: var(--cyan);
+  border: 1px solid var(--cyan);
+  font-family: 'Orbitron', sans-serif;
+}
+
+.manage-page .modal-footer .btn-light:hover {
+  background: var(--cyan);
+  color: #000;
+}
+
+.manage-page .btn-close {
+  filter: invert(1);
+}
+
+/* =====================================================
+   QUIZ  (quiz.php)
+   Sirf <body class="quiz-page"> ke andar kaam karta hai
+   ===================================================== */
+
+/* ---------- Question number + progress bar ---------- */
+.quiz-page .quiz-count {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  color: var(--pink);
+}
+
+.quiz-page .progress {
+  height: 6px;
+  border-radius: 0;
+  background: color-mix(in srgb, var(--cyan) 15%, #000);
+}
+
+.quiz-page .progress-bar {
+  background: var(--cyan);
+  box-shadow: 0 0 10px color-mix(in srgb, var(--cyan) 60%, transparent);
+  transition: width 0.4s ease;
+}
+
+/* ---------- Question ---------- */
+.quiz-page .quiz-question {
+  font-family: 'Orbitron', sans-serif;
+  line-height: 1.5;
+  color: var(--cyan);
+  text-shadow: 0 0 6px color-mix(in srgb, var(--cyan) 50%, transparent);
+}
+
+/* ---------- Options (radio) ---------- */
+.quiz-page .quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.75rem;
+  color: var(--text);
+  border: 1px solid color-mix(in srgb, var(--cyan) 40%, transparent);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.quiz-page .quiz-option input {
+  flex-shrink: 0;
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--cyan);
+}
+
+.quiz-page .quiz-option:hover {
+  border-color: var(--pink);
+  box-shadow: 0 0 15px color-mix(in srgb, var(--pink) 40%, transparent);
+}
+
+/* Jo option chuna ho wo cyan highlight ho */
+.quiz-page .quiz-option:has(input:checked) {
+  color: #fff;
+  border-color: var(--cyan);
+  background: color-mix(in srgb, var(--cyan) 10%, #000);
+  box-shadow: 0 0 15px color-mix(in srgb, var(--cyan) 40%, transparent);
+}
+
+/* ---------- Buttons ---------- */
+.quiz-page .btn-primary {
+  --bs-btn-color: var(--cyan);
+  --bs-btn-bg: transparent;
+  --bs-btn-border-color: var(--cyan);
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: var(--cyan);
+  --bs-btn-hover-border-color: var(--cyan);
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: var(--cyan);
+  --bs-btn-active-border-color: var(--cyan);
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 2px;
+}
+
+.quiz-page .btn-primary:hover {
+  box-shadow: 0 0 15px var(--cyan);
+}
+
+.quiz-page .btn-danger {
+  --bs-btn-color: var(--pink);
+  --bs-btn-bg: transparent;
+  --bs-btn-border-color: var(--pink);
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: var(--pink);
+  --bs-btn-hover-border-color: var(--pink);
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: var(--pink);
+  --bs-btn-active-border-color: var(--pink);
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 2px;
+}
+
+.quiz-page .btn-danger:hover {
+  box-shadow: 0 0 15px var(--pink);
+}
+
+/* ---------- Result ---------- */
+.quiz-page .quiz-title,
+.quiz-page .quiz-score,
+.quiz-page .quiz-sub {
+  font-family: 'Orbitron', sans-serif;
+}
+
+.quiz-page .quiz-title {
+  color: var(--cyan);
+  text-shadow: 0 0 6px color-mix(in srgb, var(--cyan) 50%, transparent);
+}
+
+.quiz-page .quiz-score {
+  color: var(--pink);
+}
+
+.quiz-page .quiz-sub {
+  color: var(--cyan);
+}
+
+.quiz-page hr {
+  border-color: var(--cyan);
+  opacity: 0.4;
+}
+
+.quiz-page .quiz-result-item {
+  padding-left: 1rem;
+  color: var(--text);
+  border-left: 2px solid var(--pink);
+}
+
+.quiz-page .quiz-correct {
+  color: var(--cyan);
+}
+
+.quiz-page ::selection {
+  background: var(--cyan);
+  color: #000;
+}
+
+/* =====================================================
+   FOOTER  (dashboard.php)
+   ===================================================== */
+.site-footer {
+  color: var(--text);
+  border-top: 1px solid color-mix(in srgb, var(--cyan) 35%, transparent);
+  box-shadow: 0 -4px 25px color-mix(in srgb, var(--cyan) 15%, transparent);
+}
+
+/* Logo + name */
+.site-footer .footer-brand {
+  font-family: 'Orbitron', sans-serif;
+  color: var(--cyan);
+  letter-spacing: 1px;
+}
+
+.site-footer .footer-text {
+  line-height: 1.7;
+}
+
+/* Column headings */
+.site-footer .footer-heading {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  color: var(--pink);
+}
+
+/* Links: cyan, hover par pink */
+.site-footer .footer-link {
+  color: var(--cyan);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.site-footer .footer-link:hover {
+  color: var(--pink);
+  padding-left: 6px;
+}
+
+/* Line + copyright */
+.site-footer .footer-line {
+  border-color: var(--cyan);
+  opacity: 0.3;
+}
+
+.site-footer .footer-copy {
+  font-size: 0.85rem;
+  color: color-mix(in srgb, var(--text) 70%, transparent);
+}
